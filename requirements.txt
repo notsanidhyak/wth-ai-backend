@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pandas
+python-docx
+PyMuPDF
+numpy
+python-multipart
+python-dotenv
